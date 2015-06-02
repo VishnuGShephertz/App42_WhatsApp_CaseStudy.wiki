@@ -41,6 +41,7 @@ Now its time to make changes in source file for App42 and GCM integration.
 * Put API and Secret key in AppConstants.java file. those you got from AppHq console when create application on our dashboard.
 * Also Put Google Project No in AppConstants.java file which you got while GCM integration.
 * App42 library Initialization that has been done in App42ChatApplication.java file.
+
 ``javaMethod
 App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
         //For debugging logs
@@ -49,6 +50,7 @@ App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
 
 ### AndroidManifest.xml configuration 
 1. **Add Permissions : **
+
 ``javaMethod
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.INTERNET" />
@@ -65,6 +67,7 @@ App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
 ``javaMethodEnd
 
 1. **Add Receivers: **
+
 ``javaMethod
  <receiver
             android:name="com.shephertz.app42.message.push.App42GCMReceiver"
@@ -82,4 +85,21 @@ App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
                 <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
                     <action android:name="android.net.wifi.WIFI_STATE_CHANGED" />                        </intent-filter>
         </receiver>
+``javaMethodEnd
+
+
+1. **Add Services: **
+
+``javaMethod
+<service android:name="com.shephertz.app42.message.push.App42GCMService" >
+        </service>
+<service android:name="com.shephertz.app42.message.backgroud.tast.ContactSysncService" />
+``javaMethodEnd
+1. **Add MetaData: **
+
+``javaMethod
+ <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
 ``javaMethodEnd
