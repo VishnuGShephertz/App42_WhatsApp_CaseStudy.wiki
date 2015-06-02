@@ -34,3 +34,52 @@ Copy latest App42 jar file in libs folder.
                 > Add google_play_service in build.gradle file.
                 > Add App42 jar library in build.gradle file.
 
+### Source configuration 
+
+Now its time to make changes in source file for App42 and GCM integration.
+
+* Put API and Secret key in AppConstants.java file. those you got from AppHq console when create application on our dashboard.
+* Also Put Google Project No in AppConstants.java file which you got while GCM integration.
+* App42 library Initialization that has been done in App42ChatApplication.java file.
+``javaMethod
+App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
+        //For debugging logs
+        App42Log.setDebug(true); 
+``javaMethodEnd
+
+### AndroidManifest.xml configuration 
+1. **Add Permissions : **
+``javaMethod
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+     <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <permission
+        android:name="com.example.app42messanger.permission.C2D_MESSAGE"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="com.example.app42messanger.permission.C2D_MESSAGE" />    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+
+``javaMethodEnd
+
+1. **Add Receivers: **
+``javaMethod
+ <receiver
+            android:name="com.shephertz.app42.message.push.App42GCMReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND" >
+            <intent-filter>
+            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+             <action android:name="com.google.android.c2dm.intent.REGISTRATION"/>
+                           <!-- Your package name here -->
+                <category android:name="com.example.app42messanger" />
+            </intent-filter>
+        </receiver>
+  <receiver android:name="com.shephertz.app42.message.backgroud.tast.AlarmReceiver" >
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+                    <action android:name="android.net.wifi.WIFI_STATE_CHANGED" />                        </intent-filter>
+        </receiver>
+``javaMethodEnd
