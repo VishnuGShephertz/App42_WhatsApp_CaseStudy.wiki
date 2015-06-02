@@ -69,6 +69,7 @@ App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
 1. **Add Receivers: **
 
 ``javaMethod
+
  <receiver
             android:name="com.shephertz.app42.message.push.App42GCMReceiver"
             android:permission="com.google.android.c2dm.permission.SEND" >
@@ -95,6 +96,8 @@ App42API.initialize(this, AppConstants.ApiKey, AppConstants.SecretKey);
         </service>
 <service android:name="com.shephertz.app42.message.backgroud.tast.ContactSysncService" />
 ``javaMethodEnd
+
+
 1. **Add MetaData: **
 
 ``javaMethod
