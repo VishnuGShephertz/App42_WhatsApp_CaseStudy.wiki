@@ -10,12 +10,12 @@ Welcome to the App42_Whats App_Case Study wiki!
 1.  [DataBase Model](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/DataBase-Model)
 1.  [Contact Management](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Contact-Management)
 1. [Group Management](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Group-Management)
-1.  Sending and Receiving Friend Messages
-1. Sending and Receiving Group Message
-1. Adding Emojicons in Chat
+1.  [Sending and Receiving Friend Messages](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Sending-and-Receiving-Friend-Messages)
+1. [Sending and Receiving Group Message](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Sending-and-Receiving-Group-Messages)
+1. [ Adding Emojicons in Chat](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Adding-Emojicons-in-Chat-Message)
 1. [Wrap up and Project download and integration](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Wrap-up-and-Project-download-and-integration)
 1. [Future Ad Ons](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Future-Add-Ons)
-1. Summary
+1. [Summary](https://github.com/VishnuGShephertz/App42_WhatsApp_CaseStudy/wiki/Summary)
 
 
 
