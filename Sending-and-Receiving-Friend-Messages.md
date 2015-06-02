@@ -2,7 +2,7 @@
 
 This is a most important aspect of this application.In this section we are going to cover these following topic.All the necessary code in ChatActivity.java file.
 
-Loading all previous messages.
+* Loading all previous messages.
 * Message Creation
 * Sending message to a friend.
 * Receive message on friend side parse it.
