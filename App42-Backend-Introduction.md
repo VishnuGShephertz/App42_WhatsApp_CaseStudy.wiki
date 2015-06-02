@@ -4,6 +4,7 @@ Storage
 Upload API
 
 So for getting started with App42 please follow below steps.
+
 1. [Register/Login](https://apphq.shephertz.com/register/app42Login) on App-HQ.
 1. Once you have been login create an App42 Cloud application there.
 1. Here you will get API and Secret Key.
