@@ -1,0 +1,4 @@
+
+Case study as a research strategy often emerges as an obvious option for developers and other new researchers who are seeking to undertake a modest scale research project based on their workplace or the comparison of a limited number of organizations.
+                    As we all know market of messaging apps are continuously emerging. **Whats App **started as an idea to link contacts with status updates became a messaging phenom that netted its founders $19 billion from the world’s largest social media site. The brain-child of Jan Koum, a Russian immigrant and college dropout, **Whats App ** is an inexpensive messaging service that allows users to send and receive images and texts.
+**Whats App ** has already reached to a certain level that inspire all others to create a kind of similar app that helps them in learning as well as in business. 
